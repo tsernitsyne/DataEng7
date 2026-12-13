@@ -1,0 +1,25 @@
+{"timestamp": "2026-12-13T17:57:53.225+00:00", "event": "started", "group": "php-iceberg-v1", "table": "gold.vacancy_answers", "existing_rows": 0}
+{"timestamp": "2026-12-13T17:57:56.303+00:00", "event": "persisted", "table_rows": 6, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 6}
+{"timestamp": "2026-12-13T17:57:58.625+00:00", "event": "persisted", "table_rows": 13, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 13}
+{"timestamp": "2026-12-13T17:58:00.799+00:00", "event": "persisted", "table_rows": 19, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 19}
+{"timestamp": "2026-12-13T17:58:04.353+00:00", "event": "persisted", "table_rows": 25, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 25}
+{"timestamp": "2026-12-13T17:58:06.632+00:00", "event": "persisted", "table_rows": 32, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 32}
+{"timestamp": "2026-12-13T17:58:08.771+00:00", "event": "persisted", "table_rows": 38, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 38}
+{"timestamp": "2026-12-13T17:58:11.066+00:00", "event": "persisted", "table_rows": 45, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 45}
+{"timestamp": "2026-12-13T17:58:13.218+00:00", "event": "persisted", "table_rows": 51, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 51}
+{"timestamp": "2026-12-13T17:58:15.377+00:00", "event": "persisted", "table_rows": 57, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 57}
+{"timestamp": "2026-12-13T17:58:17.541+00:00", "event": "persisted", "table_rows": 64, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 64}
+{"timestamp": "2026-12-13T17:58:20.077+00:00", "event": "persisted", "table_rows": 71, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 71}
+{"timestamp": "2026-12-13T17:58:22.629+00:00", "event": "persisted", "table_rows": 75, "appended_rows": 4, "duplicate_messages": 0, "next_offset": 75}
+{"timestamp": "2026-12-13T18:00:24.724+00:00", "event": "persisted", "table_rows": 82, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 82}
+{"timestamp": "2026-12-13T18:00:27.232+00:00", "event": "persisted", "table_rows": 89, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 89}
+{"timestamp": "2026-12-13T18:00:29.484+00:00", "event": "persisted", "table_rows": 95, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 95}
+{"timestamp": "2026-12-13T18:00:31.762+00:00", "event": "persisted", "table_rows": 102, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 102}
+{"timestamp": "2026-12-13T18:00:34.228+00:00", "event": "persisted", "table_rows": 109, "appended_rows": 7, "duplicate_messages": 0, "next_offset": 109}
+{"timestamp": "2026-12-13T18:00:36.610+00:00", "event": "persisted", "table_rows": 115, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 115}
+{"timestamp": "2026-12-13T18:00:39.020+00:00", "event": "persisted", "table_rows": 121, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 121}
+{"timestamp": "2026-12-13T18:00:41.161+00:00", "event": "persisted", "table_rows": 127, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 127}
+{"timestamp": "2026-12-13T18:00:43.425+00:00", "event": "persisted", "table_rows": 133, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 133}
+{"timestamp": "2026-12-13T18:00:45.550+00:00", "event": "persisted", "table_rows": 139, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 139}
+{"timestamp": "2026-12-13T18:00:47.705+00:00", "event": "persisted", "table_rows": 145, "appended_rows": 6, "duplicate_messages": 0, "next_offset": 145}
+{"timestamp": "2026-12-13T18:00:49.814+00:00", "event": "persisted", "table_rows": 150, "appended_rows": 5, "duplicate_messages": 0, "next_offset": 150}

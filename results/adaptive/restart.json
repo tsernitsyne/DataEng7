@@ -1,0 +1,20 @@
+{
+  "model": "t-decision-1-0.8b-q5_k_m",
+  "table": "gold.vacancy_answers_adaptive",
+  "chunk_threshold": 2700,
+  "chunk_mode": "window",
+  "stopped_pid": 28784,
+  "restarted_pid": 21372,
+  "stopped_offset": 75,
+  "lag_at_stop": 75,
+  "offset_before_restart": 75,
+  "first_resumed_offset": 75,
+  "first_resumed_vacancy_id": 102904545,
+  "downtime_seconds": 120.031,
+  "final_lag": 0,
+  "final_sink_lag": 0,
+  "elapsed_seconds": 181.465,
+  "active_processing_seconds": 60.358,
+  "vacancies_per_minute_including_pause": 49.6,
+  "vacancies_per_minute_excluding_pause": 146.5
+}

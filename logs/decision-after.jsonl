@@ -1,0 +1,151 @@
+{"timestamp": "2026-12-13T18:00:21.690+00:00", "event": "started", "group": "php-decision-v1", "model": "t-decision-1-0.8b-q5_k_m"}
+{"timestamp": "2026-12-13T18:00:21.776+00:00", "event": "read", "vacancy_id": 102904545, "offset": 75}
+{"timestamp": "2026-12-13T18:00:22.461+00:00", "event": "committed", "vacancy_id": 102904545, "input_offset": 75, "next_offset": 76, "answer_offset": 75, "seconds": 0.687, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:22.461+00:00", "event": "read", "vacancy_id": 101648648, "offset": 76}
+{"timestamp": "2026-12-13T18:00:22.750+00:00", "event": "committed", "vacancy_id": 101648648, "input_offset": 76, "next_offset": 77, "answer_offset": 76, "seconds": 0.297, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:22.752+00:00", "event": "read", "vacancy_id": 100100724, "offset": 77}
+{"timestamp": "2026-12-13T18:00:23.169+00:00", "event": "committed", "vacancy_id": 100100724, "input_offset": 77, "next_offset": 78, "answer_offset": 77, "seconds": 0.406, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:23.169+00:00", "event": "read", "vacancy_id": 98761967, "offset": 78}
+{"timestamp": "2026-12-13T18:00:23.449+00:00", "event": "committed", "vacancy_id": 98761967, "input_offset": 78, "next_offset": 79, "answer_offset": 78, "seconds": 0.266, "grade": "junior", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:23.450+00:00", "event": "read", "vacancy_id": 96727683, "offset": 79}
+{"timestamp": "2026-12-13T18:00:23.797+00:00", "event": "committed", "vacancy_id": 96727683, "input_offset": 79, "next_offset": 80, "answer_offset": 79, "seconds": 0.359, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:23.798+00:00", "event": "read", "vacancy_id": 96263120, "offset": 80}
+{"timestamp": "2026-12-13T18:00:24.161+00:00", "event": "committed", "vacancy_id": 96263120, "input_offset": 80, "next_offset": 81, "answer_offset": 80, "seconds": 0.359, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:24.162+00:00", "event": "read", "vacancy_id": 94945145, "offset": 81}
+{"timestamp": "2026-12-13T18:00:24.404+00:00", "event": "committed", "vacancy_id": 94945145, "input_offset": 81, "next_offset": 82, "answer_offset": 81, "seconds": 0.25, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:24.404+00:00", "event": "read", "vacancy_id": 81566025, "offset": 82}
+{"timestamp": "2026-12-13T18:00:24.972+00:00", "event": "committed", "vacancy_id": 81566025, "input_offset": 82, "next_offset": 83, "answer_offset": 82, "seconds": 0.563, "grade": "junior", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:24.972+00:00", "event": "read", "vacancy_id": 76798636, "offset": 83}
+{"timestamp": "2026-12-13T18:00:25.365+00:00", "event": "committed", "vacancy_id": 76798636, "input_offset": 83, "next_offset": 84, "answer_offset": 83, "seconds": 0.39, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:25.365+00:00", "event": "read", "vacancy_id": 35533398, "offset": 84}
+{"timestamp": "2026-12-13T18:00:25.750+00:00", "event": "committed", "vacancy_id": 35533398, "input_offset": 84, "next_offset": 85, "answer_offset": 84, "seconds": 0.391, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:25.750+00:00", "event": "read", "vacancy_id": 107266353, "offset": 85}
+{"timestamp": "2026-12-13T18:00:26.112+00:00", "event": "committed", "vacancy_id": 107266353, "input_offset": 85, "next_offset": 86, "answer_offset": 85, "seconds": 0.359, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:26.112+00:00", "event": "read", "vacancy_id": 107265754, "offset": 86}
+{"timestamp": "2026-12-13T18:00:26.350+00:00", "event": "committed", "vacancy_id": 107265754, "input_offset": 86, "next_offset": 87, "answer_offset": 86, "seconds": 0.235, "grade": "junior", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:26.351+00:00", "event": "read", "vacancy_id": 107265173, "offset": 87}
+{"timestamp": "2026-12-13T18:00:26.676+00:00", "event": "committed", "vacancy_id": 107265173, "input_offset": 87, "next_offset": 88, "answer_offset": 87, "seconds": 0.328, "grade": "senior", "work_format": "гибрид"}
+{"timestamp": "2026-12-13T18:00:26.676+00:00", "event": "read", "vacancy_id": 107261522, "offset": 88}
+{"timestamp": "2026-12-13T18:00:26.910+00:00", "event": "committed", "vacancy_id": 107261522, "input_offset": 88, "next_offset": 89, "answer_offset": 88, "seconds": 0.234, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:26.911+00:00", "event": "read", "vacancy_id": 107258629, "offset": 89}
+{"timestamp": "2026-12-13T18:00:27.210+00:00", "event": "committed", "vacancy_id": 107258629, "input_offset": 89, "next_offset": 90, "answer_offset": 89, "seconds": 0.297, "grade": "junior", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:27.210+00:00", "event": "read", "vacancy_id": 107255088, "offset": 90}
+{"timestamp": "2026-12-13T18:00:27.580+00:00", "event": "committed", "vacancy_id": 107255088, "input_offset": 90, "next_offset": 91, "answer_offset": 90, "seconds": 0.375, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:27.580+00:00", "event": "read", "vacancy_id": 107251335, "offset": 91}
+{"timestamp": "2026-12-13T18:00:27.840+00:00", "event": "committed", "vacancy_id": 107251335, "input_offset": 91, "next_offset": 92, "answer_offset": 91, "seconds": 0.25, "grade": "junior", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:27.841+00:00", "event": "read", "vacancy_id": 107243059, "offset": 92}
+{"timestamp": "2026-12-13T18:00:28.358+00:00", "event": "committed", "vacancy_id": 107243059, "input_offset": 92, "next_offset": 93, "answer_offset": 92, "seconds": 0.515, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:28.359+00:00", "event": "read", "vacancy_id": 107241905, "offset": 93}
+{"timestamp": "2026-12-13T18:00:28.717+00:00", "event": "committed", "vacancy_id": 107241905, "input_offset": 93, "next_offset": 94, "answer_offset": 93, "seconds": 0.36, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:28.718+00:00", "event": "read", "vacancy_id": 107235080, "offset": 94}
+{"timestamp": "2026-12-13T18:00:29.147+00:00", "event": "committed", "vacancy_id": 107235080, "input_offset": 94, "next_offset": 95, "answer_offset": 94, "seconds": 0.422, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:29.147+00:00", "event": "read", "vacancy_id": 107234966, "offset": 95}
+{"timestamp": "2026-12-13T18:00:29.537+00:00", "event": "committed", "vacancy_id": 107234966, "input_offset": 95, "next_offset": 96, "answer_offset": 95, "seconds": 0.39, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:29.537+00:00", "event": "read", "vacancy_id": 107230879, "offset": 96}
+{"timestamp": "2026-12-13T18:00:29.872+00:00", "event": "committed", "vacancy_id": 107230879, "input_offset": 96, "next_offset": 97, "answer_offset": 96, "seconds": 0.344, "grade": "junior", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:29.873+00:00", "event": "read", "vacancy_id": 107227947, "offset": 97}
+{"timestamp": "2026-12-13T18:00:30.278+00:00", "event": "committed", "vacancy_id": 107227947, "input_offset": 97, "next_offset": 98, "answer_offset": 97, "seconds": 0.406, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:30.279+00:00", "event": "read", "vacancy_id": 107226329, "offset": 98}
+{"timestamp": "2026-12-13T18:00:30.636+00:00", "event": "committed", "vacancy_id": 107226329, "input_offset": 98, "next_offset": 99, "answer_offset": 98, "seconds": 0.344, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:30.637+00:00", "event": "read", "vacancy_id": 107224860, "offset": 99}
+{"timestamp": "2026-12-13T18:00:30.954+00:00", "event": "committed", "vacancy_id": 107224860, "input_offset": 99, "next_offset": 100, "answer_offset": 99, "seconds": 0.328, "grade": "junior", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:30.954+00:00", "event": "read", "vacancy_id": 107086559, "offset": 100}
+{"timestamp": "2026-12-13T18:00:31.260+00:00", "event": "committed", "vacancy_id": 107086559, "input_offset": 100, "next_offset": 101, "answer_offset": 100, "seconds": 0.297, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:31.261+00:00", "event": "read", "vacancy_id": 107050161, "offset": 101}
+{"timestamp": "2026-12-13T18:00:31.682+00:00", "event": "committed", "vacancy_id": 107050161, "input_offset": 101, "next_offset": 102, "answer_offset": 101, "seconds": 0.422, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:31.682+00:00", "event": "read", "vacancy_id": 107034427, "offset": 102}
+{"timestamp": "2026-12-13T18:00:32.130+00:00", "event": "committed", "vacancy_id": 107034427, "input_offset": 102, "next_offset": 103, "answer_offset": 102, "seconds": 0.453, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:32.131+00:00", "event": "read", "vacancy_id": 107023738, "offset": 103}
+{"timestamp": "2026-12-13T18:00:32.552+00:00", "event": "committed", "vacancy_id": 107023738, "input_offset": 103, "next_offset": 104, "answer_offset": 103, "seconds": 0.422, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:32.553+00:00", "event": "read", "vacancy_id": 107016889, "offset": 104}
+{"timestamp": "2026-12-13T18:00:32.907+00:00", "event": "committed", "vacancy_id": 107016889, "input_offset": 104, "next_offset": 105, "answer_offset": 104, "seconds": 0.359, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:32.907+00:00", "event": "read", "vacancy_id": 106974145, "offset": 105}
+{"timestamp": "2026-12-13T18:00:33.292+00:00", "event": "committed", "vacancy_id": 106974145, "input_offset": 105, "next_offset": 106, "answer_offset": 105, "seconds": 0.375, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:33.292+00:00", "event": "read", "vacancy_id": 106932953, "offset": 106}
+{"timestamp": "2026-12-13T18:00:33.628+00:00", "event": "committed", "vacancy_id": 106932953, "input_offset": 106, "next_offset": 107, "answer_offset": 106, "seconds": 0.344, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:33.628+00:00", "event": "read", "vacancy_id": 106793728, "offset": 107}
+{"timestamp": "2026-12-13T18:00:33.963+00:00", "event": "committed", "vacancy_id": 106793728, "input_offset": 107, "next_offset": 108, "answer_offset": 107, "seconds": 0.328, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:33.963+00:00", "event": "read", "vacancy_id": 106784223, "offset": 108}
+{"timestamp": "2026-12-13T18:00:34.163+00:00", "event": "committed", "vacancy_id": 106784223, "input_offset": 108, "next_offset": 109, "answer_offset": 108, "seconds": 0.203, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:34.163+00:00", "event": "read", "vacancy_id": 106776809, "offset": 109}
+{"timestamp": "2026-12-13T18:00:34.485+00:00", "event": "committed", "vacancy_id": 106776809, "input_offset": 109, "next_offset": 110, "answer_offset": 109, "seconds": 0.328, "grade": "junior", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:34.485+00:00", "event": "read", "vacancy_id": 106762288, "offset": 110}
+{"timestamp": "2026-12-13T18:00:34.724+00:00", "event": "committed", "vacancy_id": 106762288, "input_offset": 110, "next_offset": 111, "answer_offset": 110, "seconds": 0.235, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:34.725+00:00", "event": "read", "vacancy_id": 106753055, "offset": 111}
+{"timestamp": "2026-12-13T18:00:35.186+00:00", "event": "committed", "vacancy_id": 106753055, "input_offset": 111, "next_offset": 112, "answer_offset": 111, "seconds": 0.469, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:35.186+00:00", "event": "read", "vacancy_id": 106664557, "offset": 112}
+{"timestamp": "2026-12-13T18:00:35.628+00:00", "event": "committed", "vacancy_id": 106664557, "input_offset": 112, "next_offset": 113, "answer_offset": 112, "seconds": 0.437, "grade": "senior", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:35.629+00:00", "event": "read", "vacancy_id": 106654310, "offset": 113}
+{"timestamp": "2026-12-13T18:00:36.033+00:00", "event": "committed", "vacancy_id": 106654310, "input_offset": 113, "next_offset": 114, "answer_offset": 113, "seconds": 0.406, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:36.033+00:00", "event": "read", "vacancy_id": 106624690, "offset": 114}
+{"timestamp": "2026-12-13T18:00:36.286+00:00", "event": "committed", "vacancy_id": 106624690, "input_offset": 114, "next_offset": 115, "answer_offset": 114, "seconds": 0.25, "grade": "middle", "work_format": "гибрид"}
+{"timestamp": "2026-12-13T18:00:36.287+00:00", "event": "read", "vacancy_id": 106596069, "offset": 115}
+{"timestamp": "2026-12-13T18:00:36.691+00:00", "event": "committed", "vacancy_id": 106596069, "input_offset": 115, "next_offset": 116, "answer_offset": 115, "seconds": 0.407, "grade": "middle", "work_format": "гибрид"}
+{"timestamp": "2026-12-13T18:00:36.691+00:00", "event": "read", "vacancy_id": 106520183, "offset": 116}
+{"timestamp": "2026-12-13T18:00:37.087+00:00", "event": "committed", "vacancy_id": 106520183, "input_offset": 116, "next_offset": 117, "answer_offset": 116, "seconds": 0.39, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:37.087+00:00", "event": "read", "vacancy_id": 106492602, "offset": 117}
+{"timestamp": "2026-12-13T18:00:37.553+00:00", "event": "committed", "vacancy_id": 106492602, "input_offset": 117, "next_offset": 118, "answer_offset": 117, "seconds": 0.469, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:37.553+00:00", "event": "read", "vacancy_id": 106488412, "offset": 118}
+{"timestamp": "2026-12-13T18:00:37.948+00:00", "event": "committed", "vacancy_id": 106488412, "input_offset": 118, "next_offset": 119, "answer_offset": 118, "seconds": 0.391, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:37.949+00:00", "event": "read", "vacancy_id": 106321626, "offset": 119}
+{"timestamp": "2026-12-13T18:00:38.350+00:00", "event": "committed", "vacancy_id": 106321626, "input_offset": 119, "next_offset": 120, "answer_offset": 119, "seconds": 0.406, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:38.351+00:00", "event": "read", "vacancy_id": 106307296, "offset": 120}
+{"timestamp": "2026-12-13T18:00:38.663+00:00", "event": "committed", "vacancy_id": 106307296, "input_offset": 120, "next_offset": 121, "answer_offset": 120, "seconds": 0.312, "grade": "junior", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:38.663+00:00", "event": "read", "vacancy_id": 106303770, "offset": 121}
+{"timestamp": "2026-12-13T18:00:39.010+00:00", "event": "committed", "vacancy_id": 106303770, "input_offset": 121, "next_offset": 122, "answer_offset": 121, "seconds": 0.344, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:39.010+00:00", "event": "read", "vacancy_id": 106301439, "offset": 122}
+{"timestamp": "2026-12-13T18:00:39.414+00:00", "event": "committed", "vacancy_id": 106301439, "input_offset": 122, "next_offset": 123, "answer_offset": 122, "seconds": 0.406, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:39.415+00:00", "event": "read", "vacancy_id": 106299802, "offset": 123}
+{"timestamp": "2026-12-13T18:00:39.849+00:00", "event": "committed", "vacancy_id": 106299802, "input_offset": 123, "next_offset": 124, "answer_offset": 123, "seconds": 0.438, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:39.849+00:00", "event": "read", "vacancy_id": 106275422, "offset": 124}
+{"timestamp": "2026-12-13T18:00:40.267+00:00", "event": "committed", "vacancy_id": 106275422, "input_offset": 124, "next_offset": 125, "answer_offset": 124, "seconds": 0.422, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:40.267+00:00", "event": "read", "vacancy_id": 106270512, "offset": 125}
+{"timestamp": "2026-12-13T18:00:40.683+00:00", "event": "committed", "vacancy_id": 106270512, "input_offset": 125, "next_offset": 126, "answer_offset": 125, "seconds": 0.406, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:40.684+00:00", "event": "read", "vacancy_id": 106121068, "offset": 126}
+{"timestamp": "2026-12-13T18:00:41.081+00:00", "event": "committed", "vacancy_id": 106121068, "input_offset": 126, "next_offset": 127, "answer_offset": 126, "seconds": 0.406, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:41.081+00:00", "event": "read", "vacancy_id": 106083172, "offset": 127}
+{"timestamp": "2026-12-13T18:00:41.373+00:00", "event": "committed", "vacancy_id": 106083172, "input_offset": 127, "next_offset": 128, "answer_offset": 127, "seconds": 0.297, "grade": "senior", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:41.374+00:00", "event": "read", "vacancy_id": 106080276, "offset": 128}
+{"timestamp": "2026-12-13T18:00:41.654+00:00", "event": "committed", "vacancy_id": 106080276, "input_offset": 128, "next_offset": 129, "answer_offset": 128, "seconds": 0.281, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:41.654+00:00", "event": "read", "vacancy_id": 106054050, "offset": 129}
+{"timestamp": "2026-12-13T18:00:41.988+00:00", "event": "committed", "vacancy_id": 106054050, "input_offset": 129, "next_offset": 130, "answer_offset": 129, "seconds": 0.328, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:41.988+00:00", "event": "read", "vacancy_id": 106054022, "offset": 130}
+{"timestamp": "2026-12-13T18:00:42.388+00:00", "event": "committed", "vacancy_id": 106054022, "input_offset": 130, "next_offset": 131, "answer_offset": 130, "seconds": 0.407, "grade": "junior", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:42.389+00:00", "event": "read", "vacancy_id": 106034617, "offset": 131}
+{"timestamp": "2026-12-13T18:00:42.726+00:00", "event": "committed", "vacancy_id": 106034617, "input_offset": 131, "next_offset": 132, "answer_offset": 131, "seconds": 0.328, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:42.726+00:00", "event": "read", "vacancy_id": 105783487, "offset": 132}
+{"timestamp": "2026-12-13T18:00:43.108+00:00", "event": "committed", "vacancy_id": 105783487, "input_offset": 132, "next_offset": 133, "answer_offset": 132, "seconds": 0.39, "grade": "junior", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:43.108+00:00", "event": "read", "vacancy_id": 105459288, "offset": 133}
+{"timestamp": "2026-12-13T18:00:43.368+00:00", "event": "committed", "vacancy_id": 105459288, "input_offset": 133, "next_offset": 134, "answer_offset": 133, "seconds": 0.25, "grade": "junior", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:43.369+00:00", "event": "read", "vacancy_id": 105101734, "offset": 134}
+{"timestamp": "2026-12-13T18:00:43.695+00:00", "event": "committed", "vacancy_id": 105101734, "input_offset": 134, "next_offset": 135, "answer_offset": 134, "seconds": 0.329, "grade": "junior", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:43.695+00:00", "event": "read", "vacancy_id": 104648309, "offset": 135}
+{"timestamp": "2026-12-13T18:00:44.149+00:00", "event": "committed", "vacancy_id": 104648309, "input_offset": 135, "next_offset": 136, "answer_offset": 135, "seconds": 0.453, "grade": "middle", "work_format": "гибрид"}
+{"timestamp": "2026-12-13T18:00:44.149+00:00", "event": "read", "vacancy_id": 103905904, "offset": 136}
+{"timestamp": "2026-12-13T18:00:44.433+00:00", "event": "committed", "vacancy_id": 103905904, "input_offset": 136, "next_offset": 137, "answer_offset": 136, "seconds": 0.281, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:44.433+00:00", "event": "read", "vacancy_id": 103902984, "offset": 137}
+{"timestamp": "2026-12-13T18:00:44.805+00:00", "event": "committed", "vacancy_id": 103902984, "input_offset": 137, "next_offset": 138, "answer_offset": 137, "seconds": 0.375, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:44.805+00:00", "event": "read", "vacancy_id": 102843472, "offset": 138}
+{"timestamp": "2026-12-13T18:00:45.180+00:00", "event": "committed", "vacancy_id": 102843472, "input_offset": 138, "next_offset": 139, "answer_offset": 138, "seconds": 0.375, "grade": "junior", "work_format": "гибрид"}
+{"timestamp": "2026-12-13T18:00:45.180+00:00", "event": "read", "vacancy_id": 101730090, "offset": 139}
+{"timestamp": "2026-12-13T18:00:45.506+00:00", "event": "committed", "vacancy_id": 101730090, "input_offset": 139, "next_offset": 140, "answer_offset": 139, "seconds": 0.328, "grade": "middle", "work_format": "офис"}
+{"timestamp": "2026-12-13T18:00:45.507+00:00", "event": "read", "vacancy_id": 100558180, "offset": 140}
+{"timestamp": "2026-12-13T18:00:45.938+00:00", "event": "committed", "vacancy_id": 100558180, "input_offset": 140, "next_offset": 141, "answer_offset": 140, "seconds": 0.438, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:45.939+00:00", "event": "read", "vacancy_id": 99575301, "offset": 141}
+{"timestamp": "2026-12-13T18:00:46.300+00:00", "event": "committed", "vacancy_id": 99575301, "input_offset": 141, "next_offset": 142, "answer_offset": 141, "seconds": 0.359, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:46.300+00:00", "event": "read", "vacancy_id": 98592222, "offset": 142}
+{"timestamp": "2026-12-13T18:00:46.635+00:00", "event": "committed", "vacancy_id": 98592222, "input_offset": 142, "next_offset": 143, "answer_offset": 142, "seconds": 0.328, "grade": "junior", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:46.636+00:00", "event": "read", "vacancy_id": 97696758, "offset": 143}
+{"timestamp": "2026-12-13T18:00:47.047+00:00", "event": "committed", "vacancy_id": 97696758, "input_offset": 143, "next_offset": 144, "answer_offset": 143, "seconds": 0.422, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:47.047+00:00", "event": "read", "vacancy_id": 97647532, "offset": 144}
+{"timestamp": "2026-12-13T18:00:47.377+00:00", "event": "committed", "vacancy_id": 97647532, "input_offset": 144, "next_offset": 145, "answer_offset": 144, "seconds": 0.328, "grade": "middle", "work_format": "гибрид"}
+{"timestamp": "2026-12-13T18:00:47.378+00:00", "event": "read", "vacancy_id": 96708035, "offset": 145}
+{"timestamp": "2026-12-13T18:00:47.755+00:00", "event": "committed", "vacancy_id": 96708035, "input_offset": 145, "next_offset": 146, "answer_offset": 145, "seconds": 0.375, "grade": "middle", "work_format": "не указано"}
+{"timestamp": "2026-12-13T18:00:47.755+00:00", "event": "read", "vacancy_id": 94757747, "offset": 146}
+{"timestamp": "2026-12-13T18:00:48.049+00:00", "event": "committed", "vacancy_id": 94757747, "input_offset": 146, "next_offset": 147, "answer_offset": 146, "seconds": 0.297, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:48.049+00:00", "event": "read", "vacancy_id": 94688805, "offset": 147}
+{"timestamp": "2026-12-13T18:00:48.354+00:00", "event": "committed", "vacancy_id": 94688805, "input_offset": 147, "next_offset": 148, "answer_offset": 147, "seconds": 0.297, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:48.354+00:00", "event": "read", "vacancy_id": 90948717, "offset": 148}
+{"timestamp": "2026-12-13T18:00:48.742+00:00", "event": "committed", "vacancy_id": 90948717, "input_offset": 148, "next_offset": 149, "answer_offset": 148, "seconds": 0.39, "grade": "middle", "work_format": "удалённо"}
+{"timestamp": "2026-12-13T18:00:48.742+00:00", "event": "read", "vacancy_id": 87663797, "offset": 149}
+{"timestamp": "2026-12-13T18:00:48.992+00:00", "event": "committed", "vacancy_id": 87663797, "input_offset": 149, "next_offset": 150, "answer_offset": 149, "seconds": 0.25, "grade": "middle", "work_format": "не указано"}

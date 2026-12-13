@@ -1,0 +1,11 @@
+{
+  "source_table": "silver.php_vacancies",
+  "source_snapshot_id": 3500361396636817157,
+  "silver_rows": 5379,
+  "examined_rows": 156,
+  "duplicate_descriptions_skipped": 6,
+  "selected_rows": 150,
+  "first_date": "2024-09-14",
+  "last_date": "2024-09-13",
+  "longest_chars": 6402
+}

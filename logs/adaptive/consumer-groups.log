@@ -1,0 +1,16 @@
+
+2026-12-13T18:03:46.694+00:00 stopped
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+php-decision-v1 vacancies       0          75              150             75              rdkafka-f820b8be-d7d7-48d1-a4ec-fe8e0bce4352 /172.23.0.1     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+php-iceberg-v1  answers         0          75              75              0               rdkafka-5288116c-0b6a-490b-973d-d33963317e77 /172.23.0.1     rdkafka
+
+2026-12-13T18:06:20.615+00:00 completed
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+php-decision-v1 vacancies       0          150             150             0               rdkafka-ccf85df1-9d5e-4300-a5ee-4477bf81abf1 /172.23.0.1     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+php-iceberg-v1  answers         0          150             150             0               rdkafka-5288116c-0b6a-490b-973d-d33963317e77 /172.23.0.1     rdkafka

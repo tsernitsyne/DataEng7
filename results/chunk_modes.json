@@ -1,0 +1,44 @@
+{
+  "t-decision-optimized-fixed": {
+    "vacancies": 20,
+    "full_correct": 16,
+    "chunks_correct": 18,
+    "different": 2,
+    "fixed_by_chunks": 2,
+    "broken_by_chunks": 0,
+    "full_total_seconds": 5.642,
+    "chunks_total_seconds": 11.786,
+    "full_mean_seconds": 0.2821,
+    "chunks_mean_seconds": 0.5893,
+    "time_ratio": 2.089,
+    "chunk_requests": 76
+  },
+  "t-decision-optimized-window": {
+    "vacancies": 20,
+    "full_correct": 16,
+    "chunks_correct": 19,
+    "different": 3,
+    "fixed_by_chunks": 3,
+    "broken_by_chunks": 0,
+    "full_total_seconds": 5.148,
+    "chunks_total_seconds": 9.941,
+    "full_mean_seconds": 0.2574,
+    "chunks_mean_seconds": 0.4971,
+    "time_ratio": 1.931,
+    "chunk_requests": 59
+  },
+  "t-decision-optimized-recursive": {
+    "vacancies": 20,
+    "full_correct": 16,
+    "chunks_correct": 17,
+    "different": 1,
+    "fixed_by_chunks": 1,
+    "broken_by_chunks": 0,
+    "full_total_seconds": 5.113,
+    "chunks_total_seconds": 10.404,
+    "full_mean_seconds": 0.2556,
+    "chunks_mean_seconds": 0.5202,
+    "time_ratio": 2.035,
+    "chunk_requests": 60
+  }
+}

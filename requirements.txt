@@ -1,0 +1,5 @@
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==20.0.0
+confluent-kafka==2.12.2
+jsonschema==4.25.1
+rfc3339-validator==0.1.4

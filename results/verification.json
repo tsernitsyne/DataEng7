@@ -1,0 +1,8 @@
+{
+  "expected": 150,
+  "iceberg_rows": 150,
+  "distinct_ids": 150,
+  "missing_ids": [],
+  "extra_ids": [],
+  "duplicate_counts": {}
+}

@@ -1,0 +1,18 @@
+{
+  "model": "t-decision-1-0.8b-q5_k_m",
+  "chunk_threshold": null,
+  "stopped_pid": 25620,
+  "restarted_pid": 5780,
+  "stopped_offset": 75,
+  "lag_at_stop": 75,
+  "offset_before_restart": 75,
+  "first_resumed_offset": 75,
+  "first_resumed_vacancy_id": 102904545,
+  "downtime_seconds": 120.015,
+  "final_lag": 0,
+  "final_sink_lag": 0,
+  "elapsed_seconds": 175.715,
+  "active_processing_seconds": 54.92,
+  "vacancies_per_minute_including_pause": 51.22,
+  "vacancies_per_minute_excluding_pause": 161.58
+}
